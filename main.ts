@@ -29,7 +29,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const RECIPE =
   "SAUVAGE AT HOME — 30 ml EDT, 15% (inspired-by formula, not Dior's)\n" +
   "Stage 1 — base, weeks 1–2: ambroxan 10% 0.6 ml + vanilla absolute 0.4 ml + Sichuan pepper EO 0.4 ml + star anise EO 0.2 ml in 10 ml perfumer's alcohol. Shake daily, dark, ~20°C.\n" +
-  "Stage 2 — heart & top, weeks 3–4: add lavender EO 1.1 ml, then bergamot EO 1.8 ml; top up to 30 ml with alcohol. Macerate 2 more weeks.\n" +
+  "Stage 2 — heart & top, weeks 3–4: add lavender EO 1.1 ml, then bergamot EO 1.8 ml; top up to 30 ml with alcohol. Macerate 2 more weeks, shaking daily, dark, ~20°C.\n" +
   "Chill 48 h, filter. Final 15% EDT: bergamot sparkle first, peppered lavender heart, ambroxan-vanilla base that lasts.\n" +
   "Safety: patch-test a diluted drop on the inner arm for 24 h; alcohol is flammable — no flame, ventilate well; store dark glass, cool, away from heat and children.";
 if (RECIPE.length < 1 || RECIPE.length > 1000) {
